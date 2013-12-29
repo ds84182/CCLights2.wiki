@@ -1,0 +1,1 @@
+Welcome to the CCLights2 wiki!
