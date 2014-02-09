@@ -108,7 +108,7 @@
 		<td style="border-top: solid #C9C9C9 1px; padding: .4em;">flips the texture vertically</td>
 	</tr>
         <tr style="background-color: #FFFFFF;">
-		<td style="border-top: solid #C9C9C9 1px; padding: .4em;"><a href="/wiki/Nil_(type)" title="Nil (type)"><span style="color: darkgreen; font-style: italic">nil</span></a></td>
+		<td style="border-top: solid #C9C9C9 1px; padding: .4em;"><a href="/wiki/Nil_(type)" title="Nil (type)"><span style="color: darkgreen; font-style: italic">number</span></a> textureid</td></a></td>
 		<td style="border-top: solid #C9C9C9 1px; padding: .4em;">gpu.import(<a href="/wiki/String_(type)" title="String (type)"><span style="color: darkgreen; font-style: italic">string</span></a> imagestoredinCC,<a href="/wiki/String_(type)" title="String (type)"><span style="color: darkgreen; font-style: italic">string</span></a> file format)</td>
 		<td style="border-top: solid #C9C9C9 1px; padding: .4em;">decodes an imagefile and makes it ready for texture binding.</td>
 	</tr>
