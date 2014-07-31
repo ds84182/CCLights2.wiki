@@ -193,5 +193,10 @@
 		<td style="border-top: solid #C9C9C9 1px; padding: .4em;">gpu.clearRect(<a href="http://computercraft.info/wiki/Number_(type)" title="Number (type)"><span style="color: darkgreen; font-style: italic">number</span></a> x, <a href="/wiki/Number_(type)" title="Number (type)"><span style="color: darkgreen; font-style: italic">number</span></a> y, <a href="/wiki/Number_(type)" title="Number (type)"><span style="color: darkgreen; font-style: italic">number</span></a> width, <a href="/wiki/Number_(type)" title="Number (type)"><span style="color: darkgreen; font-style: italic">number</span></a> height)</td>
 		<td style="border-top: solid #C9C9C9 1px; padding: .4em;">Clear rectangle entirely to alpha 255</td>
 	</tr>
+<tr style="background-color: #FFFFFF;">
+		<td style="border-top: solid #C9C9C9 1px; padding: .4em;"><a href="/wiki/Nil_(type)" title="Nil (type)"><span style="color: darkgreen; font-style: italic">nil</span></a></td>
+		<td style="border-top: solid #C9C9C9 1px; padding: .4em;">gpu.origin() </td>
+		<td style="border-top: solid #C9C9C9 1px; padding: .4em;">something something affilationtransform</td>
+	</tr>
 </table>
 </html>
