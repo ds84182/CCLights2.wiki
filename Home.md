@@ -110,7 +110,7 @@
         <tr style="background-color: #FFFFFF;">
 				<td style="border-top: solid #C9C9C9 1px; padding: .4em;"><a href="/wiki/Number_(type)" title="Number (type)"><span style="color: darkgreen; font-style: italic">number</span></a> TextureID, <a href="/wiki/Number_(type)" title="Number (type)"><span style="color: darkgreen; font-style: italic">number</span></a> Width, <a href="/wiki/Number_(type)" title="Number (type)"><span style="color: darkgreen; font-style: italic">number</span></a> Height </td>
 
-		<td style="border-top: solid #C9C9C9 1px; padding: .4em;">gpu.import(<a href="/wiki/String_(type)" title="String (type)"><span style="color: darkgreen; font-style: italic">string</span></a> imagestoredinCC,<a href="/wiki/String_(type)" title="String (type)"><span style="color: darkgreen; font-style: italic">string</span></a> file format)</td>
+		<td style="border-top: solid #C9C9C9 1px; padding: .4em;">gpu.import(<a href="/wiki/String_(type)" title="String (type)"><span style="color: darkgreen; font-style: italic">string</span></a> imagestoredinCC)</td>
 		<td style="border-top: solid #C9C9C9 1px; padding: .4em;">decodes an imagefile and makes it ready for texture binding.</td>
 	</tr>
         <tr style="background-color: #FFFFFF;">
