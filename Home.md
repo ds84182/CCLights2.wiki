@@ -24,7 +24,7 @@ Please note; this documentation will always try to stay up to date with the gith
 |nil|gpu.setPixelsRawYX(number: width, number: height, number: x, number: y[, number: red[, number: green[, number blue]]])|takes an array and writes each pixel to the image. this method is accelerated by java and is faster than multiple gpu.plot calls.  This method will read in the inverse order of setPixelsRaw (each row is first, not columns)|
 |nil|gpu.flipTextureV()|flips the texture vertically|
 |number: textureID, number: width, number: height|gpu.import(string: filename)|decodes an imagefile and makes it ready for texture binding.|
-|nil|gpu.export(number: textureID, string: format)|>encodes an imagefile and makes it ready for saving.|
+|table: bytes|gpu.export(number: textureID, string: format)|>encodes an imagefile and makes it ready for saving.|
 |nil|gpu.drawText(string: text, number: x, number: y)|writes text from pixel x,y|
 |number: textWidth|gpu.getTextWidth()|Gets Text Width|
 |nil|gpu.setColor(number: red, number: green, number: blue|Sets the GPU's current color|
