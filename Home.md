@@ -40,4 +40,4 @@ Please note; this documentation will always try to stay up to date with the gith
 |nil|gpu.startFrame()|Starts a new frame (use this if you plan to draw large amounts of data)|
 |nil|gpu.endFrame()|ends the frame (ends the frame and sends the data, use this if you plan to draw large amounts of data)|
 |nil|gpu.clearRect(number: x, number: y, number: width, number: height)|Clear rectangle entirely to alpha 255|
-|nil|gpu.origin()|moves transformation to origin? (original text was something something affiliationtransform)|
+|nil|gpu.origin()|Reset RenderPoint with affline transform|
